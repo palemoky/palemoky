@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Palemoky's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4996, Total Commits  (last year) : 3538, Total PRs: 352, Total Issues: 30, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 5000, Total Commits  (last year) : 3549, Total PRs: 352, Total Issues: 30, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 14.436628399005226;
+        stroke-dashoffset: 14.435901760550891;
       }
     }
   
